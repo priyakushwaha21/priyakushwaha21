@@ -48,16 +48,20 @@
 - Integrated React, TypeScript and MySQL.
 - Implemented features for Admin, Doctor and Patient modules.
 
+**Technologies:** Java, Spring Boot, Spring Security, Spring Data JPA, Microservices, Spring Cloud, Eureka Server, OpenFeign, React.js, MySQL.
+
+**GitHub:** [Hobby Connect – Repository](https://github.com/priyakushwaha21/hospital-management-system)
+
 **2. BankEase – Secure Online Banking**
 
 - Developed a secure online banking application.
 - Focused on backend development and banking operations.
 
-**3. Beyond Adventures**
+**Technologies:** Java, Spring Boot, Spring Security, Spring Data JPA, Microservices, React.js, MySQL.
 
-- Developed a web application as a project to strengthen frontend and web development skills.
+**GitHub:** [Hobby Connect – Repository](https://github.com/priyakushwaha21/Online_Banking_Application)
 
-**4. Hobby Connect – Hobby & Business Platform**
+**3. Hobby Connect – Hobby & Business Platform**
 
 - Developed a full-stack platform connecting users with businesses in Arts, Entertainment and Recreation.
 - Enabled users to discover and save hobbies and explore related business services.
@@ -69,6 +73,19 @@
 **Technologies:** Java, Spring Boot, Spring Security, Spring Data JPA, Microservices, Spring Cloud, React.js, MySQL.
 
 **GitHub:** [Hobby Connect – Repository](https://github.com/priyakushwaha21/hobbie_bussiness)
+
+**4. Smart Contact Manager**
+
+- Developed a web-based application to manage and organize personal contacts.
+- Implemented user authentication and secure login functionality.
+- Built CRUD operations to add, update, delete and view contacts.
+- Used Spring Boot and Spring Security for backend development and authentication.
+- Integrated database operations using Spring Data JPA and MySQL.
+- Designed a user-friendly interface for contact management.
+
+**Technologies:** Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, MySQL, HTML, Thymeleaf, CSS, JavaScript.
+
+**GitHub:** [Hobby Connect – Repository](https://github.com/priyakushwaha21/smart_contact_manager)
 
 ---
 
@@ -100,15 +117,6 @@
   <a href="https://spring.io/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" width="40" height="40"/>
   </a>
-  <a href="https://spring.io/projects/spring-security" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/springsecurity/springsecurity-original.svg" alt="Spring Security" width="40" height="40"/>
-</a>
-<a href="https://spring.io/projects/spring-data-jpa" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Data JPA" width="40" height="40"/>
-</a>
-<a href="https://spring.io/projects/spring-cloud" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Cloud" width="40" height="40"/>
-</a>
   <a href="https://hibernate.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/hibernate/hibernate-original.svg" alt="Hibernate" width="40" height="40"/>
   </a>
