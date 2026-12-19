@@ -57,6 +57,19 @@
 
 - Developed a web application as a project to strengthen frontend and web development skills.
 
+**4. Hobby Connect – Hobby & Business Platform**
+
+- Developed a full-stack platform connecting users with businesses in Arts, Entertainment and Recreation.
+- Enabled users to discover and save hobbies and explore related business services.
+- Designed backend services using Java, Spring Boot and Microservices.
+- Implemented REST APIs and backend security using Spring Security.
+- Integrated React.js frontend with Spring Boot backend.
+- Worked with Spring Data JPA, Spring Cloud and MySQL.
+
+**Technologies:** Java, Spring Boot, Spring Security, Spring Data JPA, Microservices, Spring Cloud, React.js, MySQL.
+
+**GitHub:** [Hobby Connect – Repository](https://github.com/priyakushwaha21/hobbie_bussiness)
+
 ---
 
 ### 🛠️ Languages and Tools
@@ -87,9 +100,19 @@
   <a href="https://spring.io/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" width="40" height="40"/>
   </a>
+  <a href="https://spring.io/projects/spring-security" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/springsecurity/springsecurity-original.svg" alt="Spring Security" width="40" height="40"/>
+</a>
+<a href="https://spring.io/projects/spring-data-jpa" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Data JPA" width="40" height="40"/>
+</a>
+<a href="https://spring.io/projects/spring-cloud" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Cloud" width="40" height="40"/>
+</a>
   <a href="https://hibernate.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/hibernate/hibernate-original.svg" alt="Hibernate" width="40" height="40"/>
   </a>
+  
 </p>
 
 **Frontend Development**
