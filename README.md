@@ -50,7 +50,7 @@
 
 **Technologies:** Java, Spring Boot, Spring Security, Spring Data JPA, Microservices, Spring Cloud, Eureka Server, OpenFeign, React.js, MySQL.
 
-**GitHub:** [Hobby Connect – Repository](https://github.com/priyakushwaha21/hospital-management-system)
+**GitHub:** [Repository](https://github.com/priyakushwaha21/hospital-management-system)
 
 **2. BankEase – Secure Online Banking**
 
@@ -59,7 +59,7 @@
 
 **Technologies:** Java, Spring Boot, Spring Security, Spring Data JPA, Microservices, React.js, MySQL.
 
-**GitHub:** [Hobby Connect – Repository](https://github.com/priyakushwaha21/Online_Banking_Application)
+**GitHub:** [Repository](https://github.com/priyakushwaha21/Online_Banking_Application)
 
 **3. Hobby Connect – Hobby & Business Platform**
 
@@ -72,7 +72,7 @@
 
 **Technologies:** Java, Spring Boot, Spring Security, Spring Data JPA, Microservices, Spring Cloud, React.js, MySQL.
 
-**GitHub:** [Hobby Connect – Repository](https://github.com/priyakushwaha21/hobbie_bussiness)
+**GitHub:** [Repository](https://github.com/priyakushwaha21/hobbie_bussiness)
 
 **4. Smart Contact Manager**
 
@@ -85,7 +85,7 @@
 
 **Technologies:** Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, MySQL, HTML, Thymeleaf, CSS, JavaScript.
 
-**GitHub:** [Hobby Connect – Repository](https://github.com/priyakushwaha21/smart_contact_manager)
+**GitHub:** [Repository](https://github.com/priyakushwaha21/smart_contact_manager)
 
 ---
 
